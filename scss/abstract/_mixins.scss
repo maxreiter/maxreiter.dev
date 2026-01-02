@@ -1,0 +1,52 @@
+@use "initial-variables" as v;
+
+@mixin reset {
+  appearance: none;
+  background: none;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1em;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin overflow-touch {
+  -webkit-overflow-scrolling: touch;
+}
+
+@mixin small {
+  @media screen and (max-width: v.$medium - 1px)) {
+    @content;
+  }
+}
+
+@mixin medium {
+  @media screen and (min-width: v.$medium), print {
+    @content;
+  }
+}
+
+@mixin until-large {
+  @media screen and (max-width: v.$large - 1px) {
+    @content;
+  }
+}
+
+@mixin large {
+  @media screen and (min-width: v.$large) {
+    @content;
+  }
+}
+
+@mixin larger {
+  @media screen and (min-width: v.$larger) {
+    @content;
+  }
+}
+
+@mixin largest {
+  @media screen and (min-width: v.$largest) {
+    @content;
+  }
+}

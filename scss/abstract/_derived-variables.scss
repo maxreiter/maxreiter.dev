@@ -1,0 +1,38 @@
+@use "sass:color";
+@use "initial-variables" as v;
+
+$text: iv.$grey-dark;
+$text-invert: color.invert($text, $weight: 25%);
+$text-weak: iv.$grey;
+$text-strong: iv.$grey-darker;
+
+$primary: iv.$turquoise;
+$info: iv.$cyan;
+$success: iv.$green;
+$warning: iv.$yellow;
+$danger: iv.$red;
+$light: iv.$white-ter;
+$dark: iv.$grey-darker;
+
+$link: iv.$blue;
+
+$background: iv.$white-ter;
+$border: iv.$grey-lighter;
+$border-weak: iv.$grey-lightest;
+
+$code: iv.$red;
+$code-background: $background;
+
+$pre: $text;
+$pre-background: $background;
+
+$family-primary: iv.$family-sans-serif;
+$family-secondary: iv.$family-sans-serif;
+$family-code: iv.$family-monospace;
+
+$size-small: iv.$size-1;
+$size-normal: iv.$size-2;
+$size-medium: iv.$size-3;
+$size-large: iv.$size-4;
+
+$shadow-color: iv.$black;
