@@ -1,38 +1,38 @@
 @use "sass:color";
 @use "initial-variables" as v;
 
-$text: iv.$grey-dark;
+$text: v.$grey-dark;
 $text-invert: color.invert($text, $weight: 25%);
-$text-weak: iv.$grey;
-$text-strong: iv.$grey-darker;
+$text-weak: v.$grey;
+$text-strong: v.$grey-darker;
 
-$primary: iv.$turquoise;
-$info: iv.$cyan;
-$success: iv.$green;
-$warning: iv.$yellow;
-$danger: iv.$red;
-$light: iv.$white-ter;
-$dark: iv.$grey-darker;
+$primary: v.$turquoise;
+$info: v.$cyan;
+$success: v.$green;
+$warning: v.$yellow;
+$danger: v.$red;
+$light: v.$white-ter;
+$dark: v.$grey-darker;
 
-$link: iv.$blue;
+$link: v.$blue;
 
-$background: iv.$white-ter;
-$border: iv.$grey-lighter;
-$border-weak: iv.$grey-lightest;
+$background: v.$white-ter;
+$border: v.$grey-lighter;
+$border-weak: v.$grey-lightest;
 
-$code: iv.$red;
+$code: v.$red;
 $code-background: $background;
 
 $pre: $text;
 $pre-background: $background;
 
-$family-primary: iv.$family-sans-serif;
-$family-secondary: iv.$family-sans-serif;
-$family-code: iv.$family-monospace;
+$family-primary: v.$family-sans-serif;
+$family-secondary: v.$family-sans-serif;
+$family-code: v.$family-monospace;
 
-$size-small: iv.$size-1;
-$size-normal: iv.$size-2;
-$size-medium: iv.$size-3;
-$size-large: iv.$size-4;
+$size-small: v.$size-1;
+$size-normal: v.$size-2;
+$size-medium: v.$size-3;
+$size-large: v.$size-4;
 
-$shadow-color: iv.$black;
+$shadow-color: v.$black;

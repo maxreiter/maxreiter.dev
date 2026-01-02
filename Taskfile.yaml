@@ -1,0 +1,14 @@
+version: '3'
+
+tasks:
+  watch-scss:
+    desc: Compile SCSS to CSS
+    watch: true
+    sources:
+      - scss/**/*.scss
+    generates:
+      - static/css/**/*.css
+      - static/css/**/*.css.map
+    cmds:
+      - for: sources
+        cmd: bash bin/task-compile-scss {{.ITEM}}

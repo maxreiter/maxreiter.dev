@@ -16,7 +16,7 @@
 }
 
 @mixin small {
-  @media screen and (max-width: v.$medium - 1px)) {
+  @media screen and (max-width: v.$medium - 1px) {
     @content;
   }
 }

@@ -1,5 +1,5 @@
-@use "../utilities/variables" as v;
-@use "../utilities/mixins" as mx;
+@use "../abstract/variables" as v;
+@use "../abstract/mixins" as mx;
 
 $body-background-color: v.$background;
 $body-size: 1em;
@@ -93,7 +93,7 @@ button {
 }
 
 a {
-  color: v.$link-text;
+  color: v.$link;
   cursor: pointer;
   text-decoration: none;
   transition-duration: v.$duration;
@@ -147,8 +147,8 @@ span {
 }
 
 strong {
-  color: v.$strong-color;
-  font-weight: v.$strong-weight;
+  color: $strong-color;
+  font-weight: $strong-weight;
 }
 
 svg {
