@@ -1,11 +1,15 @@
 {
   "malva": {
   },
+  "markup": {
+    "indentWidth": 4
+  },
   "excludes": [
     "**/node_modules"
   ],
   "plugins": [
     "https://plugins.dprint.dev/g-plane/malva-v0.15.1.wasm",
-    "https://plugins.dprint.dev/g-plane/markup_fmt-v0.25.3.wasm"
+    "https://plugins.dprint.dev/g-plane/markup_fmt-v0.25.3.wasm",
+    "https://plugins.dprint.dev/json-0.21.1.wasm"
   ]
 }

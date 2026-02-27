@@ -1,0 +1,9 @@
+@use "../abstract/variables" as v;
+
+.hidden {
+  display: none !important;
+}
+
+.highlight {
+  color: v.$yellow;
+}

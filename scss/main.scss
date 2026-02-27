@@ -2,3 +2,19 @@
 
 @use "base/base";
 @use "base/reset";
+@use "base/helpers";
+
+@use "layout/grid";
+@use "layout/nav";
+@use "layout/main";
+@use "layout/footer";
+
+@use "components/navbar";
+@use "components/content";
+@use "components/job";
+@use "components/project";
+@use "components/sticky-button";
+
+@use "vendors/fontawesome/fontawesome";
+@use "vendors/fontawesome/solid";
+@use "vendors/fontawesome/brands";

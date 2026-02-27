@@ -1,0 +1,18 @@
+@use "../abstract/variables" as v;
+@use "../abstract/mixins";
+
+.grid {
+  width: 100vw;
+  height: 100vh;
+
+  background: url("/static/svg/background_noise.svg");
+
+  display: grid;
+  grid-template-rows: 95% 5%;
+  grid-template-columns: 20% 10% 50% 20%;
+
+  @include mixins.until-large {
+    grid-template-rows: 95% 5%;
+    grid-template-columns: 100%;
+  }
+}

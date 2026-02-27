@@ -1,28 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>All About Max Reiter</title>
+        <title>All About Max Reiter</title>
 
-    <meta name="author" content="Max Reiter">
-    <meta
-      name="description"
-      content="The biography and professional portfolio of Max Reiter"
-    >
+        <meta name="author" content="Max Reiter">
+        <meta
+            name="description"
+            content="The biography and professional portfolio of Max Reiter"
+        >
 
-    <meta property="og:title" content="All About Max Reiter">
-    <meta
-      property="og:description"
-      content="The biography and professional portfolio of Max Reiter"
-    >
-    <meta property="og:locale" content="en_US">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://maxreiter.dev">
-    <meta
-      property="og:image"
-      content="https://maxreiter.dev/static/image/graph.webp"
-    >
-  </head>
-  <body class="grid"></body>
+        <meta property="og:title" content="All About Max Reiter">
+        <meta
+            property="og:description"
+            content="The biography and professional portfolio of Max Reiter"
+        >
+        <meta property="og:locale" content="en_US">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://maxreiter.dev">
+
+        <link rel="icon" type="image/png" href="/static/favicon/favicon-96x96.png" sizes="96x96">
+        <link rel="icon" type="image/svg+xml" href="/static/favicon/favicon.svg">
+        <link rel="shortcut icon" href="/static/favicon/favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="/static/favicon/apple-touch-icon.png">
+        <meta name="apple-mobile-web-app-title" content="All About Max Reiter">
+        <link rel="manifest" href="/static/favicon/site.webmanifest">
+
+        <link rel="stylesheet" href="/static/css/index.css">
+    </head>
+    <body class="grid">
+        <nav class="nav">
+            <div id="navbar-background" class="navbar__mobile-background navbar_hidden"></div>
+            <div id="navbar-root" class="navbar navbar_hidden-mobile">
+                <div class="navbar__header">
+                    <h1 class="navbar__title">Max Reiter</h1>
+                </div>
+                <div class="navbar__links">
+                    <a class="navbar__link navbar__link_active" data-anchor-id="section-about">About</a>
+                    <a class="navbar__link" data-anchor-id="section-work">Work</a>
+                    <a class="navbar__link" data-anchor-id="section-projects">Projects</a>
+                </div>
+            </div>
+            <button id="sidebar-button" class="sticky-button sticky-button_hidden-desktop"><i class="fa-solid fa-bars"></i></button>
+        </nav>
+        <main class="main">
+            <section id="section-about" class="content">
+                <div class="content__section">
+                    <h2>Hello!</h2>
+                    <p>
+                        My name is Max Reiter. I am an IT professional and
+                        hobbyist programmer living in the Pacific Northwest 
+                        region of the United States. This website serves as a
+                        portfolio and point of reference for my professional
+                        life, where you can find details of my experience,
+                        skills and work history. If you'd like to reach out,
+                        feel free to send an email to <a
+                            href="mailto:max@maxreiter.dev"
+                        >max@maxreiter.dev</a>.
+                    </p>
+                </div>
+                <div class="content__section">
+                    <h2>About</h2>
+                    <p>
+                        Here are are some basic things about me:
+                    </p>
+                    <ul>
+                        <li>
+                            I am in my mid-twenties, transgender and prefer
+                            she/her pronouns.
+                        </li>
+                        <li>
+                            I love to code; my favorite language is <span
+                                class="highlight"
+                            >Go</span>, but I have a few others under my belt.
+                        </li>
+                        <li>
+                            I have a deep love and appreciation for music; my
+                            favorite genres are <span class="highlight"
+                            >ska</span>, <span class="highlight">punk</span> and
+                            <span class="highlight">folk</span>. My favorite
+                            artist is <span class="highlight"
+                            >Jeff Rosenstock</span>.
+                        </li>
+                        <li>
+                            I've recently taken more of an interest in film and
+                            television, particuarly comedies. Some of my
+                            favorites are <span class="highlight"
+                            >What We Do in the Shadows</span>, <span
+                                class="highlight"
+                            >Bojack Horseman</span> and <span class="highlight"
+                            >Knives Out</span>.
+                        </li>
+                        <li>I enjoy a variety of games; some of my favorites are <span class="highlight">Terraria</span>, <span class="highlight">Prey (2017)</span> and <span class="highlight">Night in the Woods</span>.
+                    </ul>
+                </div>
+            </section>
+            <section id="section-work" class="content hidden">
+                <div class="content__section">
+                    <h2>Work</h2>
+                    <p>I have been working in the IT industry since 2018, most specifically for higher education organizations. My roles have always been customer-facing, but I often take on additional responsibilities that allow me to hone my skills in other areas. Below is an abridged version of the work history you can find on my résumé; for that, please see the navbar link.
+                </div>
+                <div class="content__section">
+                    <article class="job">
+                        <div class="job__header">
+                            <h2 class="job__title">Phoenix College</h2>
+                            <div class="job__metadata">
+                                <p class="job__location"><i class="fa-solid fa-home"></i> Phoenix, AZ</p>
+                                <p class="job__date">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <time datetime="2018-09">2018</time>&ndash;<time datetime="2025-04">2025</time>
+                                </p>
+                            </div>
+                            <ul class="job__responsibilities">
+                                <li>Interface with staff and faculty through various support channels.</li>
+                                <li>Develop bespoke software to improve decomissioning process.</li>
+                                <li>Coordinate and guide part-time employees on tasks & projects.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+                <div class="content__section">
+                    <article class="job">
+                        <div class="job__header">
+                            <h2 class="job__title">Renton Technical College</h2>
+                            <div class="job__metadata">
+                                <p class="job__location"><i class="fa-solid fa-home"></i> Renton, WA</p>
+                                <p class="job__date">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <time datetime="2025-04">2025</time>
+                                </p>
+                            </div>
+                            <ul class="job__responsibilities">
+                                <li>Interface with staff, faculty and students through various support channels.</li>
+                                <li>Transition department inventory to a hosted asset management system.</li>
+                                <li>Perform day-to-day maintenance within MCM.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="section-projects" class="content hidden">
+                <div class="content__section">
+                    <h2>Projects</h2>
+                    <p>I am always working on a project, both professionally and in my spare time. Below are some of my favorites.</p>
+                </div>
+                <div class="content__section">
+                    <article class="project">
+                        <div class="project__header">
+                            <h2 class="project__title">Jaunty</h2>
+                            <div class="project__metadata">
+                                <p class="project__location"><i class="fa-solid fa-home"></i> Personal</p>
+                                <p class="project__date">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <time datetime="2019-05">2019</time>&ndash;Present
+                                </p>
+                            </div>
+                        </div>
+                        <p class="project__notes">Jaunty is an annual Minecraft server that I run for a small community of friends. Every year, we gather and play a slightly modded version of Minecraft for about a month. I am the sole developer for the project, and use a variety of tools & technologies to glue it all together. Feel free to check out <a href="https://jaunty.fun" target="_blank">its website</a> for more information</p>
+                    </article>
+                </div>
+                <div class="content__section">
+                    <article class="project">
+                        <div class="project__header">
+                            <h2 class="project__title">DCOM</h2>
+                            <div class="project__metadata">
+                                <p class="project__location"><i class="fa-solid fa-home"></i> Phoenix College</p>
+                                <p class="project__date">
+                                    <i class="fa-solid fa-calendar"></i>
+                                    <time datetime="2022-12">2022</time>&ndash;<time datetime="2025-04">2025</time>
+                                </p>
+                            </div>
+                        </div>
+                        <p class="project__notes">DCOM is custom decomissioning software I wrote during my tenure at Phoenix College. Technicians provide an asset tag via a web interface, which is then utilized by the backend to remove the associated endpoint from Active Directory, MCM and Sophos. The software is written using Go and is still in production today.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <small>&copy; 2025 Max Reiter</small>
+        </footer>
+        <script src="/static/js/index.js"></script>
+        <script>
+            main();
+        </script>
+    </body>
 </html>

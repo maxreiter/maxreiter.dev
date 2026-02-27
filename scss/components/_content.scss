@@ -1,0 +1,47 @@
+@use "../abstract/mixins";
+@use "../abstract/variables" as v;
+
+.content {
+  width: 90%;
+  height: 90%;
+  overflow-y: scroll;
+
+  display: flex;
+  flex-direction: column;
+  gap: v.$size-2;
+
+  background-color: v.$black-bis;
+
+  border-radius: v.$radius;
+  padding: v.$size-2;
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: v.$size-1;
+  }
+
+  h2 {
+    font-size: v.$size-6;
+    font-weight: bold;
+  }
+
+  p {
+    font-size: v.$size-medium;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: v.$size-1;
+
+    list-style-type: "> ";
+    list-style-position: inside;
+
+    li {
+      font-size: v.$size-medium;
+      padding-left: v.$size-1;
+    }
+  }
+}

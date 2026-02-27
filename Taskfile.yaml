@@ -1,8 +1,20 @@
 version: '3'
 
 tasks:
-  watch-scss:
-    desc: Compile SCSS to CSS
+  scss:prod:
+    desc: Compile production stylesheets
+    sources:
+     - scss/**/*.scss
+    generates:
+      - static/css/**/*.css
+    cmds:
+      - cmd: rm -f $PWD/static/css/index.css{,.map}
+        if: '[ -f $PWD/static/css/index.css ]'
+      - sass --no-source-map --style="compressed" $PWD/scss/main.scss $PWD/static/css/index.css
+
+  scss:dev:
+    desc: Watch for SCSS changes and compile development stylesheets
+    aliases: [default]
     watch: true
     sources:
       - scss/**/*.scss
@@ -10,5 +22,4 @@ tasks:
       - static/css/**/*.css
       - static/css/**/*.css.map
     cmds:
-      - for: sources
-        cmd: bash bin/task-compile-scss {{.ITEM}}
+      - sass $PWD/scss/main.scss $PWD/static/css/index.css

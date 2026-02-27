@@ -1,0 +1,28 @@
+@use "../abstract/variables" as v;
+
+.job {
+  display: flex;
+  flex-direction: column;
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__title {
+    font-size: v.$size-large;
+  }
+
+  &__metadata {
+    width: 100%;
+    height: max-content;
+
+    display: flex;
+    flex-direction: row;
+    gap: v.$size-1;
+  }
+
+  &__responsibilities {
+    margin-top: v.$size-1;
+  }
+}

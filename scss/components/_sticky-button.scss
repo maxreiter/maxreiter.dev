@@ -1,0 +1,40 @@
+@use "sass:color";
+@use "../abstract/variables" as v;
+@use "../abstract/mixins";
+
+$sticky-button-primary-color: v.$blue;
+$sticky-button-primary-hover: color.adjust(
+  $sticky-button-primary-color,
+  $lightness: 15%
+);
+
+.sticky-button {
+  position: absolute;
+  z-index: 5;
+
+  right: 25px;
+  bottom: 50px;
+
+  width: 75px;
+  height: 75px;
+
+  background-color: $sticky-button-primary-color;
+  color: v.$text;
+
+  font-size: v.$size-5;
+
+  border: none;
+  border-radius: v.$radius-rounded;
+
+  &:hover {
+    background-color: $sticky-button-primary-hover;
+  }
+
+  &_hidden-desktop {
+    display: none;
+
+    @include mixins.until-large {
+      display: block;
+    }
+  }
+}
